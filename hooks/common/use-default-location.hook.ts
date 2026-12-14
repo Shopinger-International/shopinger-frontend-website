@@ -1,4 +1,8 @@
 import { useEffect, useState } from "react";
+import { useRouter } from "next/router";
+
+// const
+import { LOCATION_PROMPT_EXCLUDED_PATHS } from "@/constants/common.constant";
 
 // hooks
 import { useLocationTooltipStateContext } from "@/provider/location-tooltip.provider";
@@ -13,6 +17,8 @@ import { getUserLocation } from "@/helpers/address.helper";
 
 const useDefaultLocationTooltipOpen = () => {
   const [default_open, setIsDefaultOpen] = useState(false);
+  const { pathname } = useRouter();
+  const is_excluded_page = LOCATION_PROMPT_EXCLUDED_PATHS.includes(pathname);
 
   const {
     is_location_hydrated,
@@ -94,7 +100,10 @@ const useDefaultLocationTooltipOpen = () => {
 
   return {
     default_open:
-      default_open && !is_login_modal_open && !is_address_modal_open,
+      default_open &&
+      !is_excluded_page &&
+      !is_login_modal_open &&
+      !is_address_modal_open,
     updateDefaultOpen: setIsDefaultOpen,
   };
 };
