@@ -5,6 +5,9 @@ import type { CountryCode } from "libphonenumber-js";
 // helpers/phone.helper.ts
 import { getCountryCallingCode } from "libphonenumber-js";
 
+// const
+import { APP_DOWNLOAD_URL } from "@/constants/common.constant";
+
 // Convert smart quotes → normal apostrophe before comparison:
 const normalizeText = (str: string) =>
   str.toLowerCase().replace(/[’‘]/g, "'").trim();
@@ -124,7 +127,16 @@ function normalizeQuery(str: string) {
     .trim();
 }
 
+// App/Play Store link for the current device (client-side only). iPadOS reports as "Macintosh", hence the touch check.
+const getAppDownloadUrl = () => {
+  const is_ios =
+    /iPhone|iPad|iPod/.test(navigator.userAgent) ||
+    (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  return is_ios ? APP_DOWNLOAD_URL.ios : APP_DOWNLOAD_URL.android;
+};
+
 export {
+  getAppDownloadUrl,
   normalizeText,
   normalizePhone,
   toFormikValidate,

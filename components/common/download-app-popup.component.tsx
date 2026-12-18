@@ -12,10 +12,12 @@ import { Download, X } from "lucide-react";
 
 // const
 import {
-  APP_DOWNLOAD_URL,
   HAS_DOWNLOAD_APP_SHOWN,
   PUBLIC_INFO_PAGE_PATHS,
 } from "@/constants/common.constant";
+
+// helpers
+import { getAppDownloadUrl } from "@/helpers/common.helper";
 
 // hooks
 import useIsMobile from "@/hooks/common/use-is-mobile.hook";
@@ -80,7 +82,7 @@ const DownloadAppPopup: FC = () => {
           </div>
 
           <a
-            href={APP_DOWNLOAD_URL}
+            href={getAppDownloadUrl()}
             target="_blank"
             rel="noopener noreferrer"
             onClick={handleClose}

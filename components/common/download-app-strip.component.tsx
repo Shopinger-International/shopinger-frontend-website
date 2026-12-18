@@ -9,10 +9,12 @@ import { X } from "lucide-react";
 
 // const
 import {
-  APP_DOWNLOAD_URL,
   HAS_DOWNLOAD_APP_STRIP_CLOSED,
   PUBLIC_INFO_PAGE_PATHS,
 } from "@/constants/common.constant";
+
+// helpers
+import { getAppDownloadUrl } from "@/helpers/common.helper";
 
 const DownloadAppStrip: FC = () => {
   const [show, setShow] = useState(false);
@@ -60,7 +62,7 @@ const DownloadAppStrip: FC = () => {
       </div>
 
       <a
-        href={APP_DOWNLOAD_URL}
+        href={getAppDownloadUrl()}
         target="_blank"
         rel="noopener noreferrer"
         className="bg-brand shrink-0 rounded-md px-4 py-1.5 text-sm font-medium text-white hover:opacity-90"
