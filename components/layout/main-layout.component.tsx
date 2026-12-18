@@ -15,6 +15,8 @@ import Footer from "@/components/footer/footer.component";
 import LoginModal from "@/components/login/login-modal.component";
 import SelectAddressDrawer from "@/components/common/select-address-drawer.component";
 import AlertPopup from "@/components/common/alert-popup.component";
+import DownloadAppPopup from "@/components/common/download-app-popup.component";
+import DownloadAppStrip from "@/components/common/download-app-strip.component";
 
 // const
 import { HAS_LOGIN_SHOWN } from "@/constants/common.constant";
@@ -128,12 +130,13 @@ const MainLayout: FC<{
         show_bottom_navigation && "mb-16.5",
       )}
     >
+      <DownloadAppStrip />
       <Header
         show_filter_sort_bar={show_filter_sort_bar}
         disable_side_filter={disable_side_filter}
         is_bottom_navigation_showing={show_bottom_navigation}
       />
-      <main className="mt-6 lg:mx-12 lg:mt-18">
+      <main className="mt-6 lg:mx-12 lg:mt-[calc(4.5rem+var(--app-strip-height))]">
         <LoginModal
           is_modal={is_mobile || !!login_modal_state.is_modal}
           heading_text={
@@ -187,6 +190,7 @@ const MainLayout: FC<{
           />
         )}
         <SelectAddressDrawer />
+        <DownloadAppPopup />
         {children}
       </main>
       <ActiveOrderStatusBanner has_bottom_nav={show_bottom_navigation} />

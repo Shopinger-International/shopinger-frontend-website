@@ -39,6 +39,7 @@
 }
 
 :root {
+  --app-strip-height: 0px; /* set while the download-app strip is shown */
   --header-height: 120px; /* adjust to match your header */
   --header-visible-height: var(
     --header-height
@@ -99,6 +100,10 @@
   :root {
     --header-height: 150px;
   }
+}
+
+:root:has(#download-app-strip) {
+  --app-strip-height: 3rem;
 }
 
 @theme inline {
