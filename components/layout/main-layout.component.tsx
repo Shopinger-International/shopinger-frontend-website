@@ -136,7 +136,7 @@ const MainLayout: FC<{
         disable_side_filter={disable_side_filter}
         is_bottom_navigation_showing={show_bottom_navigation}
       />
-      <main className="mt-6 lg:mx-12 lg:mt-18">
+      <main className="mt-6 lg:mx-12 lg:mt-[calc(4.5rem+var(--app-strip-height))]">
         <LoginModal
           is_modal={is_mobile || !!login_modal_state.is_modal}
           heading_text={

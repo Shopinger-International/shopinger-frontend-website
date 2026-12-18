@@ -25,6 +25,9 @@ import { useLoginModalContext } from "@/provider/login-modal-provider";
 import { fetchPlaces } from "@/components/common/map/location-picker/select-places.component";
 import { getUserLocation } from "@/helpers/address.helper";
 
+// data
+import { app_links } from "@/components/footer/footer-app-links.component";
+
 type IOptionType = {
   label: string;
   value: string;
@@ -481,6 +484,32 @@ const LocationTooltipContent: FC<{
                     </button>
                   </div>
                 )}
+              </div>
+            )}
+            {!query.trim().length && (
+              <div className="mt-2.5 rounded-md bg-white px-3 py-2.5">
+                <p className="text-xs font-semibold tracking-wide text-gray-600 uppercase">
+                  Download the App for Better Experience
+                </p>
+                <div className="mt-2 flex items-center gap-2">
+                  {app_links.map(({ name, href, src, width, height }) => (
+                    <a
+                      key={name}
+                      href={href}
+                      aria-label={name}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <Image
+                        src={src}
+                        alt={name}
+                        width={width}
+                        height={height}
+                        className="h-9 w-auto"
+                      />
+                    </a>
+                  ))}
+                </div>
               </div>
             )}
           </>
