@@ -3,6 +3,7 @@ import type { FC } from "react";
 
 // local components
 import FooterSocial from "@/components/footer/footer-social.component";
+import FooterAppLinks from "@/components/footer/footer-app-links.component";
 
 const FooterAddress: FC = () => {
   return (
@@ -46,6 +47,7 @@ const FooterAddress: FC = () => {
         </p>
 
         <FooterSocial />
+        <FooterAppLinks />
       </div>
     </>
   );
