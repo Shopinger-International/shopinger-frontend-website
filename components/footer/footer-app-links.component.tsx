@@ -6,7 +6,7 @@ import type { FC } from "react";
 // const
 import { APP_DOWNLOAD_URL } from "@/constants/common.constant";
 
-const app_links = [
+export const app_links = [
   {
     name: "Download on the App Store",
     href: APP_DOWNLOAD_URL.ios,

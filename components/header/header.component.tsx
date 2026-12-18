@@ -112,7 +112,7 @@ const Header: FC<{
       <header
         ref={header_ref}
         className={cn(
-          "relative top-0 z-30 w-full transition-all duration-200 ease-in",
+          "relative top-0 z-30 w-full transition-all duration-200 ease-in lg:top-(--app-strip-height)",
           is_product_page && "hidden lg:block",
           !is_mobile && "fixed",
         )}
