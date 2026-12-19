@@ -302,7 +302,7 @@ const LoginForm: FC<IProps> = ({
 
               <button
                 onClick={() => console.log(errors)}
-                className="bg-brand h-10 w-full cursor-pointer rounded-md font-bold text-white shadow-sm hover:bg-orange-600 disabled:cursor-not-allowed disabled:bg-orange-300"
+                className="bg-brand disabled:bg-bg-brand disabled:bg-brand hover:bg-brand h-10 w-full cursor-pointer rounded-md font-bold text-white shadow-sm disabled:cursor-not-allowed"
                 disabled={
                   send_otp_mutation.isPending ||
                   (login_mode === "phone" &&

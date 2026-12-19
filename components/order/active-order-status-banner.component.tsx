@@ -154,7 +154,7 @@ const ActiveOrderStatusBanner = ({
           "group flex cursor-pointer items-center justify-between gap-3.5 rounded-2xl border border-white/20 p-2.5 text-white shadow-xl backdrop-blur-sm transition-all duration-200 active:scale-[0.99]",
           is_cancelled
             ? "border-red-500 bg-red-600 shadow-red-500/25 hover:shadow-2xl hover:shadow-red-500/35"
-            : "border-emerald-500 bg-emerald-600 shadow-emerald-600/25 hover:shadow-2xl hover:shadow-emerald-600/35",
+            : "border-emerald-500 bg-[#214D42] shadow-emerald-600/25 hover:shadow-2xl hover:shadow-emerald-600/35",
         )}
       >
         <div className="flex min-w-0 flex-1 items-center gap-3">
