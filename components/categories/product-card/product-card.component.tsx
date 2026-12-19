@@ -192,7 +192,7 @@ const ProductCard: FC<IProps> = ({
                       : "text-brand",
                 )}
               >
-                <span className="inline-flex items-center gap-0.5">
+                <span className="bg-discount-badge inline-flex items-center gap-0.5">
                   {Math.round(Number(discount_percentage))}%
                   <ArrowDown className="size-3 shrink-0" strokeWidth={3.5} />
                 </span>

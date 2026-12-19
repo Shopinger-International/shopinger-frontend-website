@@ -95,20 +95,14 @@ const HomePage: NextPageWithLayout = () => {
           role="status"
           aria-label="Loading home page"
         >
-          <div className="flex flex-col items-center justify-center gap-2">
-            <div className="motion-safe:animate-bounce">
-              <Image
-                src="/Shopinger-Cart-Icon.svg"
-                alt=""
-                width={76}
-                height={60}
-                priority
-              />
-            </div>
-
-            <span className="text-brand text-center text-sm font-semibold">
-              Shopinger
-            </span>
+          <div className="motion-safe:animate-bounce">
+            <Image
+              src="/Shopinger-Cart-Icon.svg"
+              alt=""
+              width={76}
+              height={60}
+              priority
+            />
           </div>
         </div>
       ) : (
