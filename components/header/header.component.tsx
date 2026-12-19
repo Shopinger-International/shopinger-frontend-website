@@ -62,7 +62,7 @@ const Header: FC<{
   const total_cart_items = cart_details?.total_items ?? 0;
   const is_cart_disabled = total_cart_items < 1;
   const cartClassName =
-    "hidden items-center gap-2 rounded-md bg-green-700 p-2 font-medium text-white lg:flex";
+    "hidden items-center gap-2 rounded-md bg-[#214D42] p-2 font-medium text-white lg:flex";
   const cartContent = (
     <>
       <Cart width={30} height={24} fill="white" />

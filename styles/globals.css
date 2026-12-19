@@ -45,7 +45,7 @@
     --header-height
   ); /* updated by header.component on scroll */
 
-  --brand: #ff6801;
+  --brand: #5c0a19;
   --brand-foreground: #ffffff;
   --background: #fff7ed;
   --background-foreground: #111827;
@@ -94,6 +94,9 @@
   --text-primary: #353535;
   --text-dark: var(--background-foreground);
   --text-white: var(--brand-foreground);
+  --card-price: #dbf8bc;
+  --pdp-price: #dbf8bc; /* TODO: set the actual PDP price badge color */
+  --discount-badge: #fff4a1;
 }
 
 @media (max-width: 1024px) {
@@ -151,6 +154,9 @@
   --color-icon-stroke-dark: var(--icon-stroke-dark);
   --color-triangle-dark: var(--triangle-dark);
   --color-tooltip-border: var(--tooltip-border);
+  --color-discount-badge: var(--discount-badge);
+  --color-pdp-price: var(--pdp-price);
+  --color-card-price: var(--card-price);
 
   /* Text Utility Classes */
   --color-text-primary: var(--text-primary);
